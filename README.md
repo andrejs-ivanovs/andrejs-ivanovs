@@ -14,13 +14,6 @@ I'm building a small company network on my own PC. The goal is to run safe test 
   <img src="./assets/lab.svg" width="100%" alt="Lab map. Ubuntu Server VM: running, reachable over SSH. Windows 11 victim VM: installed in Hyper-V, not connected yet. Kali Linux attacker VM: planned.">
 </p>
 
-- [x] Set up an Ubuntu Server VM in VirtualBox
-- [x] Connect to it over SSH with port forwarding
-- [x] Install a Windows 11 VM in Hyper-V
-- [ ] Install Splunk
-- [ ] Connect the two machines and send Windows logs to Splunk
-- [ ] Add Kali Linux and run the first test attack
-
 ## Training log
 
 <p align="center">
